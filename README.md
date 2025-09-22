@@ -4,7 +4,7 @@
 本项目基于Hugging Face和torchvision实现，共有五种融合方法（2Naive 3Attention），在Models文件夹中查看
 
 ## Project Structure
-
+#
 ```
 |-- Multimodal-Sentiment-Analysis
     |-- Config.py
